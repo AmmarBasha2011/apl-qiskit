@@ -1,0 +1,18 @@
+{
+  "name": "qiskit",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit للغة APL",
+  "description": "الحوسبة الكمية. كلمات عربية للغة APL تلف حزمة qiskit.",
+  "entry": "qiskit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit"
+}
